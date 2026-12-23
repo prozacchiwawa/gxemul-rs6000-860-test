@@ -1,0 +1,9 @@
+{
+  "example": "os2-shutdown-example.png",
+  "test": "captures/os2-shutdown.png",
+  "steps": [
+    {
+      "compare": { }
+    }
+  ]
+}

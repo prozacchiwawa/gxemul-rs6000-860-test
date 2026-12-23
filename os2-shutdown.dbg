@@ -1,0 +1,41 @@
+until 108000000
+cont
+
+kbd 3d f0 3d
+until 1e0000000
+cont
+
+kbd 4b cb
+until +40000000
+cont
+
+kbd 4b cb
+until +40000000
+cont
+
+kbd 4b cb
+until +40000000
+cont
+
+kbd 4b cb
+until +280000000
+cont
+
+kbd 1c 9c
+until +180000000
+cont
+
+kbd 1c 9c
+until +10000000
+cont
+
+kbd 4b f0 4b
+until +8000000
+cont
+
+kbd 1c 9c
+until +20000000
+cont
+
+ss captures/os2-shutdown.png
+quit now

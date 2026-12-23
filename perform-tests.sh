@@ -17,3 +17,10 @@ python3 ./compare-image.py nt-shutdown.json
 gzip -d < hd2.img.gz > hd2.img
 ./aix415.sh
 python3 ./compare-image.py aix415-boot.json
+
+# Expand installed os2 disk.
+gzip -d < os2.img.gz > os2.img
+
+# Test os2 can boot and shut down
+./os2.sh
+python3 ./compare-image.py os2-shutdown.json
